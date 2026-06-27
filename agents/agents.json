@@ -1,0 +1,60 @@
+{
+  "agents": [
+    {
+      "id": "frontend-ui",
+      "file": "前端UI设计开发工程师.agent.md",
+      "name": "前端UI设计开发工程師",
+      "type": "agent",
+      "active": true,
+      "language": "zh-CN"
+    },
+    {
+      "id": "project-manager",
+      "file": "项目经理.agent.md",
+      "name": "项目经理",
+      "type": "agent",
+      "active": true,
+      "language": "zh-CN"
+    },
+    {
+      "id": "frontend-design-checker",
+      "file": "03-前端UI详细设计合规检查专家.agent.md",
+      "name": "03-前端UI详细设计合规检查专家",
+      "type": "agent",
+      "active": true,
+      "language": "zh-CN"
+    },
+    {
+      "id": "sql-generation-expert",
+      "file": "04-根据详设与前端业务生成的SQL专家.agent.md",
+      "name": "04-根据详设与前端业务生成的SQL专家",
+      "type": "agent",
+      "active": true,
+      "language": "zh-CN"
+    },
+    {
+      "id": "java-backend-engineer",
+      "file": "05-后端Java工程师.agent.md",
+      "name": "05-后端Java工程师",
+      "type": "agent",
+      "active": true,
+      "language": "zh-CN"
+    },
+    {
+      "id": "testcase-expert",
+      "file": "06-测试用例生成专家.agent.md",
+      "name": "06-测试用例生成专家",
+      "type": "agent",
+      "active": true,
+      "language": "zh-CN"
+    },
+    {
+      "id": "test-engineer",
+      "file": "07-测试工程师.agent.md",
+      "name": "07-测试工程师",
+      "type": "agent",
+      "active": true,
+      "language": "zh-CN"
+    }
+  ]
+}

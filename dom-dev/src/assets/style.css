@@ -1,0 +1,40 @@
+body {
+  margin: 0;
+  font-family: 'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif;
+  background: #f5f7fb;
+}
+
+#app {
+  min-height: 100vh;
+}
+
+.el-header,
+.el-aside,
+.el-main {
+  background: white;
+}
+
+.app-layout {
+  min-height: 100vh;
+}
+
+.el-menu-demo {
+  background: transparent;
+}
+
+/* 表格内操作按钮间距，防止按钮挤在一起 */
+.el-table .cell {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  white-space: nowrap;
+  overflow: visible; /* 允许按钮可见，避免被裁切 */
+}
+
+.el-table .cell .el-button {
+  padding: 4px 8px; /* 保持较小内边距 */
+  font-size: 12px;
+  line-height: 18px;
+  box-sizing: border-box;
+  margin-right: 0; /* gap 负责间距 */
+}

@@ -1,0 +1,29 @@
+# Node
+node_modules/
+dist/
+.vite/
+
+# Java
+dom-sever/target/
+dom-sever/*.log
+dom-sever/*.bat
+dom-sever/*.js
+dom-sever/*.ps1
+dom-sever/.trae/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+.env.local
+
+# Temp
+*.log
